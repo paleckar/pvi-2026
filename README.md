@@ -10,6 +10,7 @@
 | 4. | 15.10.2026 | [Zarovnání obrazů](slides/pvi-04-registration.pdf)              | geometrické transformace a odhad, RANSAC, Hough, detekce, panorama |
 | 5. | 29.10.2026 | [Kalibrace kamery, stereo](slides/pvi-05-stereo.pdf)            | lin. model, kalibrace, stereo, epipolární geometrie, triangulace   |
 | 6. | 19.11.2026 | [Úvod do strojového učení a klasifikace](slides/pvi-07-ml.pdf)  | lin. klasifikace, gradient descent, zpětná propagace, MLP          |
+| 7. | 26.11.2026 | [Konvoluční sítě](slides/pvi-08-convnets.pdf)                   | konvoluce, konv. sítě, transfer learning, regularizace, trénování  |
 
 
 ## Cvičení
