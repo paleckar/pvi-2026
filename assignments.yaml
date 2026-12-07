@@ -184,3 +184,47 @@
         bias: bias
         predict_fn: predict
         accuracy_fn: accuracy
+
+- notebook: children_vs_adults
+  testfile: test_children_vs_adults
+  deadline: 2027-01-04
+  tests:
+    - name: TestDataset
+      points: 2
+      params:
+        train_dataset: train_dataset
+        valid_dataset: valid_dataset
+    - name: TestModel
+      points: 1
+      params:
+        model: model
+        valid_dataset: valid_dataset
+    - name: TestTrainEpoch
+      points: 3
+      params:
+        train_fn: train_epoch
+    - name: TestEvaluate
+      points: 2
+      params:
+        evaluate_fn: evaluate
+    - name: TestPredict
+      points: 2
+      params:
+        predict_fn: predict
+        model: model
+    - name: TestAccuracy
+      points: 5
+      params:
+        predict_fn: predict
+        model: model
+    - name: TestAccuracyBonus
+      points: 3
+      bonus: true
+      params:
+        predict_fn: predict
+        model: model
+    - name: TestOcclusion
+      points: 5
+      bonus: true
+      params:
+        occlusion_fn: occlusion_map

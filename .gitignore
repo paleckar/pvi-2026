@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Extracted datasets (only the zip files are versioned)
+data/children_vs_adults/
