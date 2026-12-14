@@ -2,15 +2,16 @@
 
 ## Přednášky
 
-| #  | datum      | přednáška                                                       | obsah                                                              |
-|----|------------|-----------------------------------------------------------------|--------------------------------------------------------------------|
-| 1. | 24.9.2026  | [Úvod](slides/pvi-01-intro.pdf)                                 | podmínky, úvod, pořízení obrazu, barevné prostory                  |
-| 2. | 1.10.2026  | [Lokální zájmové body a oblasti I](slides/pvi-02-keypoints.pdf) | Harris, LoG, DoG                                                   |
-| 3. | 8.10.2026  | [Lokální zájmové body a oblasti II](slides/pvi-03-features.pdf) | SIFT, approx. NN, SURF, MSER, ORB a další                          |
-| 4. | 15.10.2026 | [Zarovnání obrazů](slides/pvi-04-registration.pdf)              | geometrické transformace a odhad, RANSAC, Hough, detekce, panorama |
-| 5. | 29.10.2026 | [Kalibrace kamery, stereo](slides/pvi-05-stereo.pdf)            | lin. model, kalibrace, stereo, epipolární geometrie, triangulace   |
-| 6. | 19.11.2026 | [Úvod do strojového učení a klasifikace](slides/pvi-07-ml.pdf)  | lin. klasifikace, gradient descent, zpětná propagace, MLP          |
-| 7. | 26.11.2026 | [Konvoluční sítě](slides/pvi-08-convnets.pdf)                   | konvoluce, konv. sítě, transfer learning, regularizace, trénování  |
+| #  | datum      | přednáška                                                       | obsah                                                               |
+|----|------------|-----------------------------------------------------------------|---------------------------------------------------------------------|
+| 1. | 24.9.2026  | [Úvod](slides/pvi-01-intro.pdf)                                 | podmínky, úvod, pořízení obrazu, barevné prostory                   |
+| 2. | 1.10.2026  | [Lokální zájmové body a oblasti I](slides/pvi-02-keypoints.pdf) | Harris, LoG, DoG                                                    |
+| 3. | 8.10.2026  | [Lokální zájmové body a oblasti II](slides/pvi-03-features.pdf) | SIFT, approx. NN, SURF, MSER, ORB a další                           |
+| 4. | 15.10.2026 | [Zarovnání obrazů](slides/pvi-04-registration.pdf)              | geometrické transformace a odhad, RANSAC, Hough, detekce, panorama  |
+| 5. | 29.10.2026 | [Kalibrace kamery, stereo](slides/pvi-05-stereo.pdf)            | lin. model, kalibrace, stereo, epipolární geometrie, triangulace    |
+| 6. | 19.11.2026 | [Úvod do strojového učení a klasifikace](slides/pvi-07-ml.pdf)  | lin. klasifikace, gradient descent, zpětná propagace, MLP           |
+| 7. | 26.11.2026 | [Konvoluční sítě](slides/pvi-08-convnets.pdf)                   | konvoluce, konv. sítě, transfer learning, regularizace, trénování   |
+| 8. | 10.12.2026 | [Detekce objektů](slides/pvi-09-detection.pdf)                  | lokalizace, detekce, one/two-stage detekce, Faster R-CNN, YOLO, mAP |
 
 
 ## Cvičení
@@ -25,6 +26,7 @@
 | 3. | [id_recognition](assignments/id_recognition.ipynb)         | 19 (+4) | 16.11.2026 |
 | 4. | [digit_recognition](assignments/digit_recognition.ipynb)   | 15 (+5) | 7.12.2026  |
 | 5. | [children_vs_adults](assignments/children_vs_adults.ipynb) | 15 (+8) | 4.1.2027   |
+| 6. | [strawberries](assignments/strawberries.ipynb)             | 12 (+7) | 11.1.2027  |
 
 
 ## Nastavení

@@ -11,3 +11,10 @@ wheels/
 
 # Extracted datasets (only the zip files are versioned)
 data/children_vs_adults/
+data/strawberries/
+data/Sunflower_detection_final*/
+
+# Training outputs and downloaded weights of ultralytics
+runs/
+*.pt
+*.cache

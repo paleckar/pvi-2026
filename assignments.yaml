@@ -228,3 +228,40 @@
       bonus: true
       params:
         occlusion_fn: occlusion_map
+
+- notebook: strawberries
+  testfile: test_strawberries
+  deadline: 2027-01-11
+  tests:
+    - name: TestCvatToYolo
+      points: 3
+      params:
+        cvat_to_yolo_fn: cvat_to_yolo
+    - name: TestLabels
+      points: 3
+      params:
+        data_root: data_root
+        dataset_yaml: dataset_yaml
+    - name: TestDetect
+      points: 3
+      params:
+        detect_fn: detect
+        model: model
+    - name: TestAccuracy
+      points: 3
+      params:
+        detect_fn: detect
+        model: model
+        metrics: metrics
+    - name: TestBestThreshold
+      points: 2
+      bonus: true
+      params:
+        threshold_fn: best_threshold
+        metrics: metrics
+    - name: TestSunflowers
+      points: 5
+      bonus: true
+      params:
+        sunflower_model: sunflower_model
+        sunflower_metrics: sunflower_metrics
