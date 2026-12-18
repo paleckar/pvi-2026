@@ -12,6 +12,7 @@
 | 6. | 19.11.2026 | [Úvod do strojového učení a klasifikace](slides/pvi-07-ml.pdf)  | lin. klasifikace, gradient descent, zpětná propagace, MLP           |
 | 7. | 26.11.2026 | [Konvoluční sítě](slides/pvi-08-convnets.pdf)                   | konvoluce, konv. sítě, transfer learning, regularizace, trénování   |
 | 8. | 10.12.2026 | [Detekce objektů](slides/pvi-09-detection.pdf)                  | lokalizace, detekce, one/two-stage detekce, Faster R-CNN, YOLO, mAP |
+| 9. | 17.12.2026 | [Segmentace](slides/pvi-11-segmentation.pdf)                    | sémantická/objektová/panoptická segmentace, U-Net, Mask R-CNN, SAM  |
 
 
 ## Cvičení
